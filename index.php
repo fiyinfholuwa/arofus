@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-$whatsappUrl = 'https://chat.whatsapp.com/IYjLKSkgnRG1ZMpnysmW9o?s=cl&p=i&mlu=3';
+$whatsappUrl = 'https://chat.whatsapp.com/FVQrSZGox1B8kgRtraVYLS?s=cl&p=i&mlu=3';
 $formValues = [
   'fname' => '',
   'lname' => '',
